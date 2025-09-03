@@ -12,13 +12,13 @@ Announcement card">
   wedding invitation card 
           •Elegant watercolor background for softness . 
           •personalised bride & groom illustration . 
-          •Golden typography ~luxury and sophistication. 
+          •Golden typography luxury and sophistication. 
           •Floral/ornamental borders and festive look. 
           •Clean , balanced design~mix of tradition & modernity
   **project 3**
   Coffee shop logo 
            •coffee cup+steam = clean brand identity. 
-           •Earthy netural tones ~cozy cafe vibes. 
+           •Earthy netural tones >cozy cafe vibes. 
            •stylish readable font~premium branding. 
            •simple memorable icon for multiple assets. 
            •organic leaf accents = natural welcomeing mood. 
