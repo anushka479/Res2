@@ -15,6 +15,7 @@ Announcement card">
           •Golden typography luxury and sophistication. 
           •Floral/ornamental borders and festive look. 
           •Clean , balanced design~mix of tradition & modernity
+          
   **project 3**
   Coffee shop logo 
            •coffee cup+steam = clean brand identity. 
